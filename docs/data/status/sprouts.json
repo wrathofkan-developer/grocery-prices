@@ -1,7 +1,7 @@
 {
   "chain": "sprouts",
   "ok": true,
-  "at": "2026-12-03T01:40:03.929Z",
+  "at": "2026-12-03T16:02:46.540Z",
   "runner": "windows",
   "items": 421,
   "active": 421,
@@ -13,6 +13,12 @@
       "name": "Weekly Ad",
       "valid_from": "2026-12-02",
       "valid_to": "2026-12-06"
+    },
+    {
+      "id": "21847257152011596",
+      "name": "Monthly Ad",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-29"
     }
   ],
   "last_error": null
