@@ -1,12 +1,12 @@
 {
   "chain": "traderjoes",
   "ok": true,
-  "at": "2026-12-03T10:08:31.545Z",
+  "at": "2026-12-04T15:51:10.429Z",
   "runner": "github",
-  "items": 1567,
-  "active": 1567,
+  "items": 1562,
+  "active": 1562,
   "upcoming": 0,
-  "priced": 1567,
+  "priced": 1562,
   "ads": [],
   "last_error": null
 }
