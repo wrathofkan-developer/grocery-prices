@@ -1,20 +1,13 @@
 {
   "chain": "safeway",
   "ok": true,
-  "at": "2026-12-08T20:17:25.926Z",
+  "at": "2026-12-09T22:19:48.366Z",
   "runner": "github",
-  "items": 399,
-  "active": 202,
-  "upcoming": 197,
-  "priced": 342,
+  "items": 208,
+  "active": 193,
+  "upcoming": 15,
+  "priced": 180,
   "ads": [
-    {
-      "id": "8242311",
-      "name": "Weekly Ad - Safeway - NorCal",
-      "valid_from": "2026-12-02",
-      "valid_to": "2026-12-08",
-      "posted": "2026-12-01"
-    },
     {
       "id": "8255446",
       "name": "Weekly Ad - Safeway - NorCal",
