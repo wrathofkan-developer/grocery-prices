@@ -1,12 +1,12 @@
 {
   "chain": "sprouts",
   "ok": true,
-  "at": "2026-12-09T17:18:35.207Z",
+  "at": "2026-12-10T01:40:04.336Z",
   "runner": "windows",
-  "items": 440,
-  "active": 440,
+  "items": 431,
+  "active": 431,
   "upcoming": 0,
-  "priced": 440,
+  "priced": 431,
   "ads": [
     {
       "id": "21836554577010968",
