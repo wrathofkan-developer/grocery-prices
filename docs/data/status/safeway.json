@@ -1,12 +1,12 @@
 {
   "chain": "safeway",
   "ok": true,
-  "at": "2026-12-17T15:00:14.328Z",
+  "at": "2026-12-18T13:45:49.896Z",
   "runner": "github",
-  "items": 483,
-  "active": 447,
-  "upcoming": 36,
-  "priced": 416,
+  "items": 493,
+  "active": 491,
+  "upcoming": 2,
+  "priced": 426,
   "ads": [
     {
       "id": "8265919",
@@ -14,6 +14,13 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-25",
       "posted": "2026-12-15"
+    },
+    {
+      "id": "8286731",
+      "name": "Safeway - Norcal - SP",
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-25",
+      "posted": "2026-12-17"
     },
     {
       "id": "8265920",
