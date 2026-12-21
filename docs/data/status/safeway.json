@@ -1,11 +1,11 @@
 {
   "chain": "safeway",
   "ok": true,
-  "at": "2026-12-20T14:23:27.594Z",
+  "at": "2026-12-21T16:48:14.709Z",
   "runner": "github",
   "items": 459,
-  "active": 457,
-  "upcoming": 2,
+  "active": 459,
+  "upcoming": 0,
   "priced": 392,
   "ads": [
     {

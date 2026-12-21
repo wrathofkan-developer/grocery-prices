@@ -1,18 +1,18 @@
 {
   "chain": "costco",
   "ok": true,
-  "at": "2026-12-20T14:23:50.321Z",
+  "at": "2026-12-21T16:49:01.126Z",
   "runner": "github",
-  "items": 164,
-  "active": 164,
+  "items": 220,
+  "active": 220,
   "upcoming": 0,
-  "priced": 64,
+  "priced": 39,
   "ads": [
     {
-      "id": "book-2026-11-16",
+      "id": "book-2026-12-21",
       "name": "Member-Only Savings",
-      "valid_from": "2026-11-16",
-      "valid_to": "2026-12-20"
+      "valid_from": "2026-12-21",
+      "valid_to": "2027-01-18"
     }
   ],
   "last_error": null
