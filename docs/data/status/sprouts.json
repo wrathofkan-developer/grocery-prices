@@ -1,18 +1,24 @@
 {
   "chain": "sprouts",
   "ok": true,
-  "at": "2026-12-31T01:40:07.188Z",
+  "at": "2027-01-02T03:24:51.006Z",
   "runner": "windows",
-  "items": 393,
-  "active": 393,
+  "items": 325,
+  "active": 325,
   "upcoming": 0,
-  "priced": 393,
+  "priced": 325,
   "ads": [
     {
-      "id": "21957517785016700",
+      "id": "22059362628019672",
       "name": "Weekly Ad",
-      "valid_from": "2026-12-26",
-      "valid_to": "2026-12-31"
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-01-05"
+    },
+    {
+      "id": "22089759723001160",
+      "name": "Monthly Ad",
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-01-26"
     }
   ],
   "last_error": null
